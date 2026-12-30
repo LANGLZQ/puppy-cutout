@@ -1,0 +1,6 @@
+[project]
+name="puppy-cutout"
+version="1.0.1"
+description="小狗抠图：图片导入、批量队列、本地 rembg/端点对接、纯色背景抠图、透明 PNG 导出"
+requires-python=">=3.9"
+dependencies=[]
